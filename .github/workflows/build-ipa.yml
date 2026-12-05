@@ -9,7 +9,7 @@
 #   CERT_BASE64（p12 证书 base64）、CERT_PASSWORD、PROVISIONING_PROFILE_BASE64、
 #   DEVELOPMENT_TEAM，并取消下方对应步骤的注释。
 
-name: Build iOS IPA
+name: Build iOS IPA # mxr111 build
 
 on:
   push:
